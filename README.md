@@ -10,7 +10,6 @@ The project also includes a Shiny dashboard that lets users interactively filter
 .
 ├── Project_Code_Clean_and_Model.R      # Main analysis script: cleaning, time series creation, modeling, evaluation
 ├── shiny_app.R.                        # Shiny dashboard script
-├── Time Series with IMDb Data.pdf      # Final project write-up
 └── README.md                           # Project overview and usage guide
 ```
 
