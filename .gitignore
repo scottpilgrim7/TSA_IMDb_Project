@@ -27,3 +27,5 @@ revdep/
 *.tmp
 *.temp
 *~
+
+Rplots.pdf
