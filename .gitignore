@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# R session/history files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project state
+.Rproj.user/
+
+# Generated cache/build artifacts
+*.Rproj~
+*.Rout
+*.Rcheck/
+revdep/
+
+# Local data files
+# Keep raw datasets out of GitHub; document where to download them in README.md.
+*.csv
+*.tsv
+*.xlsx
+*.rds
+*.RDS
+
+# Temporary files
+*.tmp
+*.temp
+*~
